@@ -1,3 +1,5 @@
+## Helper function
+
 ```
 require_once 'vendor/autoload.php';
 
