@@ -7,3 +7,5 @@ Web site hubculture: https://hubculture.com
 HubCulture API: https://id.hubculture.com
 
 Swagger: https://api.hubculture.com
+
+Developers page: https://developers.hubculture.com/
